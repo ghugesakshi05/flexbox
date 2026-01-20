@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Flexboxes</title>
+    <style>
+        body {
+            background-color: rgb(240, 246, 246);
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .item {
+            height: 400px;
+            width: 300px;
+            margin: 5px;
+            border: 1px solid rgb(237, 232, 232);
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .item:hover {
+            border: 1px solid rgb(206, 203, 203);
+        }
+
+        .main-img {
+            border-radius: 10px 10px 0px 0px;
+            margin-bottom: 5px;
+        }
+
+
+        .project-heading {
+            font-size: 23px;
+            font-weight: 600;
+            font-family: cursive;
+        }
+
+        .sub-container {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .course-name {
+            background-color: rgb(179, 227, 246);
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+        .project-description {
+            font-size: 14px;
+            color: rgb(105, 105, 105);
+        }
+
+        .tech-stack {
+            display: flex;
+            justify-content: space-between;
+            width: 260px;
+            margin-top: 10px;
+        }
+
+        .tech {
+            background-color: rgb(211, 208, 208);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-right: 10px;
+            font-size: 12px;
+            cursor: pointer;
+            border: 1px solid rgb(189, 185, 185);
+        }
+
+        .tech:hover{
+            background: #e3e3e3;
+        }
+
+
+        .project-duration {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: rgb(136, 134, 134);
+            margin-top: 20px;
+        }
+
+        .project-durationinfo {
+            font-size: 14px;
+        }
+
+        .user-profile-img {
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+
+        .project-duration-sub-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .calendar-img {
+            margin-right: 5px;
+        }
+
+        .hr-line {
+            margin: 10px 0px;
+            border: rgb(212, 204, 204) 0.2px solid;
+        }
+
+        .additional {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .additional-sub-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .additional-sub-info-1 {
+            color: rgb(64, 127, 191);
+            font-weight: 500;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+    <body>
+    <div class="container">
+        <div class="item">
+            <img src="./image/rtc-homepage.jpg" width="300px" class="main-img" />
+
+            <div class="sub-container">
+                <span class="project-heading">Road To Code</span>
+                <br />
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-description">
+                    this project is serve as the foundation for e-commerce website specializing in the sale of
+                    electronics gadgets.
+                </p>
+
+                <div class="tech-stack">
+                </div>
+
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+
+
+                <div class="project-duration">
+                    <div class="project-duration-sub-info">
+                        <img src="./image/calendar.svg" height="20px" class="calendar-img" />
+                        <span class="project-durationinfo">Nov 2025-Nov 2025</span>
+                    </div>
+                    <div class="project-duration-sub-info">
+                        <img src="./image/vrushali.jpeg" height="20px" class="user-profile-img" />
+                        <span class="project-durationinfo">Vrushali gade</span>
+                    </div>
+                </div>
+
+                <hr class="hr-line" />
+
+                <div class="additional">
+                    <div class="additional-sub-info">
+                        <img src="./image/clap-logo.svg" height="22px" style="margin-right: 5px;" />
+                        <span style="margin-right: 5px;">123</span>
+
+                        <img src="./image/comment.svg" height="25px" style="margin-right: 5px;" />
+                        <span style="margin-right: 10px;">5</span>
+
+                        <img src="./image/share-logo.svg" height="20px" style="margin-right: 5px" />
+                    </div>
+
+                    <div>
+                        <span class="additional-sub-info-1">see more =></span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="item"><img src="./image/rtc-homepage.jpg" width="300px" class="main-img" />
+
+            <div class="sub-container">
+                <span class="project-heading">Road To Code</span>
+                <br />
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-description">
+                    this project is serve as the foundation for e-commerce website specializing in the sale of
+                    electronics gadgets.
+                </p>
+
+                <div class="tech-stack">
+                </div>
+
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+
+                <div class="project-duration">
+                    <div class="project-duration-sub-info">
+                        <img src="./image/calendar.svg" height="20px" class="calendar-img" />
+                        <span class="project-durationinfo">Nov 2025-Nov 2025</span>
+                    </div>
+                    <div class="project-duration-sub-info">
+                        <img src="./image/vrushali.jpeg" height="20px" class="user-profile-img" />
+                        <span class="project-durationinfo">Vrushali gade</span>
+                    </div>
+                </div>
+
+                <hr class="hr-line" />
+
+                <div class="additional">
+                    <div class="additional-sub-info">
+                        <img src="./image/clap-logo.svg" height="22px" style="margin-right: 5px;" />
+                        <span style="margin-right: 5px;">123</span>
+
+                        <img src="./image/comment.svg" height="25px" style="margin-right: 5px;" />
+                        <span style="margin-right: 10px;">5</span>
+
+                        <img src="./image/share-logo.svg" height="20px" style="margin-right: 5px" />
+                    </div>
+
+                    <div>
+                        <span class="additional-sub-info-1">see more =></span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="item"><img src="./image/rtc-homepage.jpg" width="300px" class="main-img" />
+
+            <div class="sub-container">
+                <span class="project-heading">Road To Code</span>
+                <br />
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-description">
+                    this project is serve as the foundation for e-commerce website specializing in the sale of
+                    electronics gadgets.
+                </p>
+
+                <div class="tech-stack">
+                </div>
+
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+
+                <div class="project-duration">
+                    <div class="project-duration-sub-info">
+                        <img src="./image/calendar.svg" height="20px" class="calendar-img" />
+                        <span class="project-durationinfo">Nov 2025-Nov 2025</span>
+                    </div>
+                    <div class="project-duration-sub-info">
+                        <img src="./image/vrushali.jpeg" height="20px" class="user-profile-img" />
+                        <span class="project-durationinfo">Vrushali gade</span>
+                    </div>
+                </div>
+
+                <hr class="hr-line" />
+
+                <div class="additional">
+                    <div class="additional-sub-info">
+                        <img src="./image/clap-logo.svg" height="22px" style="margin-right: 5px;" />
+                        <span style="margin-right: 5px;">123</span>
+
+                        <img src="./image/comment.svg" height="25px" style="margin-right: 5px;" />
+                        <span style="margin-right: 10px;">5</span>
+
+                        <img src="./image/share-logo.svg" height="20px" style="margin-right: 5px" />
+                    </div>
+
+                    <div>
+                        <span class="additional-sub-info-1">see more =></span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="item"><img src="./image/rtc-homepage.jpg" width="300px" class="main-img" />
+
+            <div class="sub-container">
+                <span class="project-heading">Road To Code</span>
+                <br />
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="project-description">
+                    this project is serve as the foundation for e-commerce website specializing in the sale of
+                    electronics gadgets.
+                </p>
+
+                <div class="tech-stack">
+                </div>
+
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+
+                <div class="project-duration">
+                    <div class="project-duration-sub-info">
+                        <img src="./image/calendar.svg" height="20px" class="calendar-img" />
+                        <span class="project-durationinfo">Nov 2025-Nov 2025</span>
+                    </div>
+                    <div class="project-duration-sub-info">
+                        <img src="./image/vrushali.jpeg" height="20px" class="user-profile-img" />
+                        <span class="project-durationinfo">Vrushali gade</span>
+                    </div>
+                </div>
+
+                <hr class="hr-line" />
+
+                <div class="additional">
+                    <div class="additional-sub-info">
+                        <img src="./image/clap-logo.svg" height="22px" style="margin-right: 5px;" />
+                        <span style="margin-right: 5px;">123</span>
+
+                        <img src="./image/comment.svg" height="25px" style="margin-right: 5px;" />
+                        <span style="margin-right: 10px;">5</span>
+
+                        <img src="./image/share-logo.svg" height="20px" style="margin-right: 5px" />
+                    </div>
+
+                    <div>
+                        <span class="additional-sub-info-1">see more =></span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
